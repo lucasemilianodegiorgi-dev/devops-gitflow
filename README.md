@@ -1,10 +1,16 @@
 # DevOps Portfolio — Path
 
-Repo de práctica del plan DevOps.
+Demostración del flujo Gitflow aplicado a scripts Linux.
 
-## Ramas
-- `main` — código estable, solo merge via PR
-- `develop` — integración continua
-- `feature/*` — funcionalidades nuevas
-- `hotfix/*` — correcciones urgentes en producción
-# Develop branch activa
+## Flujo Gitflow
+
+- main → producción
+- develop → integración
+- feature/* → nuevas funcionalidades
+- hotfix/* → correcciones urgentes
+- release/* → preparación de versiones
+
+## Versiones
+
+- v1.0 → release inicial
+- v1.1 → hotfix permisos logs
